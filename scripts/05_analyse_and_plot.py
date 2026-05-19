@@ -799,12 +799,9 @@ def plot_amplification(amp_df, out_png, kind):
 
 
 # ----------------------------------------------------------------------
-# Backwards-compatible aliases
 # ----------------------------------------------------------------------
+# Backwards-compatible aliases
 # Earlier versions of this script had regime-specific function names
-# (`export_engagement_amplification`, `plot_engagement_amplification`).
-# The aliases below preserve the older API for any external code or
-# notebook that imports from this module by name.
 
 def export_engagement_amplification(df, out_csv, out_md):
     return export_amplification(df, "regime", out_csv, out_md)

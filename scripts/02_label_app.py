@@ -256,6 +256,6 @@ with col2:
             st.session_state["row_index"] = next_idx
             st.rerun()
         else:
-            st.info("No unlabeled rows left 🎉")
+            st.info("No unlabeled rows left")
 
 # To run this app from the command line: py -m streamlit run 02_label_app.py
